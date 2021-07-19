@@ -1,6 +1,13 @@
+### Text QR, non-supported URL
+
+In the following URL you can generate a QR from text or any URL
+
+https://www.qr-code-generator.com/solutions/text-qr-code/
+
+The expected result is that QR generated from text does not load any website or adds any entry to the journal of scanned QRs in the app. An QR generated from an URL will only add it 
+
 ### Visito 
 
-> Name: Visito
 > Logo: 
 
 <img src="https://user-images.githubusercontent.com/14931519/118277105-b51d7e80-b4c8-11eb-839c-953f9510fa27.png" width="350px" />
