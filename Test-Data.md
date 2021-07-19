@@ -19,7 +19,7 @@ The expected result is that QR generated from text does not load any website or 
 
 <img width="350px" src="https://user-images.githubusercontent.com/14931519/118276900-7982b480-b4c8-11eb-9d31-05604aa933a9.png" />
 
-### ZzeuSs
+### ZzeuSs
 
 > Logo:
 > 
