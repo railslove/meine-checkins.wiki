@@ -63,6 +63,8 @@ GNU AGPL (GNU Affero General Public License v3.0)
 → github.com/railslove/meine-checkins
 
 
+
+
 **Security and Data Privacy Questions**
 
 
@@ -108,7 +110,7 @@ Incognito mode is always used on the WebView within the app.
 The app asks only about the permission to use the camera to scan the barcode.
 
 
-> **What personal information does the app require? **
+> **What personal information does the app require?**
     
 
 Name, Surname, Street, ZIP, City and the Phone number. The information are required to perform a location registration in a venue required by the German law (Coronaschutzverordnung - CoronaSchuVO)
@@ -177,7 +179,7 @@ After successfully entering the contact data, the guest receives a "check-in tic
 Please feel free to contact us at [link] if you encounter any problems and we will deal with the issue immediately. In case of problems you can still leave your data the analog way, with pen and paper.
 
 **Additional Questions**
-**> Who is My Checkins for?**
+> **Who is My Checkins for?**
 
 The app is for all customers, guests and visitors of restaurants, cultural events, hairdressers and other services or businesses that need to track contact details according to the Corona Protection Ordinance. The app can be used to scan QR codes from different providers, the operator has the freedom to choose whose system to use. 
 
@@ -187,7 +189,7 @@ The app is for all customers, guests and visitors of restaurants, cultural event
 The app is free of charge and can be used throughout Germany. So you have little hassle when you check in, you don't need to have every app for that provider installed. 
 
 
->** How can I check out?**
+> **How can I check out?**
 
 When you leave the location, simply press the "Check Out" button that appears at the bottom of the app after you have checked in. If you forget, you will be automatically checked out after 4 hrs.
 
@@ -207,17 +209,17 @@ With Meine Checkins, contact tracing works independently to the provider of the 
 You can find the current providers with their logo on the website, in the app and in the imprint.
 
 
->** What is "Wir für Digitalisierung"?**
+> **What is "Wir für Digitalisierung"?**
 
 We for Digitization is an initiative of various startups with the goal of pushing the digital diversity of contact capture.
 
 
-**> Is the app free of charge?**
+> **Is the app free of charge?**
 
 The app is completely free of charge.
 
 
->** Can my checkins be used nationwide?**
+> **Can my checkins be used nationwide?**
 
 Yes, you can use the app in every state. In addition, providers of contact data collection systems will find the option "Join as a provider" in the "Check-ins" menu - if you know of a provider in your region who is not yet a member, feel free to suggest the app to them. 
 
@@ -225,6 +227,9 @@ Yes, you can use the app in every state. In addition, providers of contact data 
 > **Why should I use this app and not other alternatives?**
 
 With this app you have the possibility to use a universal app for registering your data. In this way, you avoid downloading additional apps from the individual providers and only use one platform that has all the others integrated.
+
+
+
 
 **Integration Guideline**
 **Prerequisite**
