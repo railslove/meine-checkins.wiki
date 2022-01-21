@@ -1,10 +1,24 @@
-### Text QR, non-supported URL
+The app aim is to help fill in contact forms that businesses are required to have for contact tracing with COVID. The data is transmitted over `https` and the WebView on the application uses incognito mode. This mode will save nothing: no cookies, local storage, etc. which means the information is only transmitted over `https` to the checkin provider site and no session data is saved. 
 
-In the following URL you can generate a QR from text or any URL
+The user data is only saved in the phone's local storage.
+
+# Test cases
+
+## Invalid
+
+Text or an url that does not start with `https` will be considered invalid. 
+
+To generate a QR for these test cases you can use a tool like
 
 https://www.qr-code-generator.com/solutions/text-qr-code/
 
-The expected result is that QR generated from text does not load any website or adds any entry to the journal of scanned QRs in the app. An QR generated from an URL will only add it 
+and generate a test case for `text` or an URL that would be invalid like `http://www.`.
+
+## Valid test cases
+
+From the following test cases we expect to be able to fill the checkin provider form. On the app there should be an entry on the checkin list after a checkin is done. The checkin state (checked in, checked out) should be reflected on the list. 
+
+It could happen that one of these checkin providers is out of date and the QR does not work. If this happens please open a new issue 
 
 ### Visito 
 
