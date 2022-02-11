@@ -11,15 +11,15 @@ Steps to test:
 
 Expected: 
 
-QR code opens website and fills the form
+ - QR code opens website and fills the form
 
 Actual: 
 
-Should fill all the given fields. 
+- All the data previously entered on the phone is used to fill the form 
 
 Possible: 
 
-It is possible that some of the fields are filled but others not because the website might be out of date or the site did not implement the autofill fields yet.
+- Some of the data is correctly autofilled and other is not. So as a user you have to enter it. Reasons could be: website might be out of date or the site did not implement the autofill fields yet. Please report when this happens so we can contact the site.
 
 # Test data
 
