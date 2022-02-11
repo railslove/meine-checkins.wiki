@@ -2,6 +2,35 @@ The app aim is to help fill in contact forms that businesses are required to hav
 
 The user data is only saved in the phone's local storage.
 
+# Dummy test data
+
+Here you can find some test data
+
+```
+Name (Vorname):
+Mister
+
+Surname (Nachname):
+Miss
+
+Address (Straße):
+Triftstr. 3
+
+ZIP (Postleitzahl):
+13353
+
+City (Ort):
+Berlin
+
+Phone (Telephonenummer):
+017612341234
+
+E-Mail:
+no-mail@info.com
+```
+
+We don't validate the data given (name, address, phone, etc.) since each of the COVID contact sites might have different validation. We only require
+
 # Test cases
 
 ## Invalid
