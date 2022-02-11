@@ -1,8 +1,27 @@
-The app aim is to help fill in contact forms that businesses are required to have for contact tracing with COVID. The data is transmitted over `https` and the WebView on the application uses incognito mode. This mode will save nothing: no cookies, local storage, etc. which means the information is only transmitted over `https` to the checkin provider site and no session data is saved. 
+The app helps the user fill in COVID data that businesses are required to have for contact tracing with COVID. 
+
+The data is transmitted over `https` and the WebView on the application uses incognito mode. This mode will save nothing: no cookies, local storage, etc. which means the information is only transmitted over `https` to the checkin provider site and no session data is saved. 
 
 The user data is only saved in the phone's local storage.
 
-# Dummy test data
+Steps to test:
+
+- fill data
+- scan one of the QR codes here
+
+Expected: 
+
+QR code opens website and fills the form
+
+Actual: 
+
+Should fill all the given fields. 
+
+Possible: 
+
+It is possible that some of the fields are filled but others not because the website might be out of date or the site did not implement the autofill fields yet.
+
+# Test data
 
 Here you can find some test data
 
