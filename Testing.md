@@ -29,7 +29,7 @@ E-Mail:
 no-mail@info.com
 ```
 
-We don't validate the data given (name, address, phone, etc.) since each of the COVID contact sites might have different validation. We only require
+We don't validate the data given (name, address, phone, etc.) since each of the COVID contact sites might have different validation. We only require is there to potentially save a step to the user (validation) when all data given is correct.
 
 # Test cases
 
