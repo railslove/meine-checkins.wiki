@@ -1,4 +1,4 @@
-The app helps the user fill in COVID data that businesses are required to have for contact tracing with COVID. 
+The app helps the user fill in COVID data for businesses are required to have for contact tracing with COVID in Germany. 
 
 The data is transmitted over `https` and the WebView on the application uses incognito mode. This mode will save nothing: no cookies, local storage, etc. which means the information is only transmitted over `https` to the checkin provider site and no session data is saved. 
 
